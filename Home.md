@@ -6,13 +6,13 @@
 
 
 # Implementation steps
-  1. Import the RIPE DB into do-portal
-    a. Harmonize DB structure with CERT-eu. 
-    b. Import script which throws away previous __RIPE DB__ import (but not manual data)
-  2. Implement abuse_c finder via a RESTful API
-  3. Possibility to enter manual data (orgs, contacts, associations to netblock) - *for admin accounts*
-  4. Add functionality that a (non-admin) user can edit and change her contact infos as well as network infos (*careful*: only sub-netblocks of the netblocks which are assigned to the org of the user).
-  5. Manual onboarding: send account logins to the top 10% of the country's IP space which (usually ) hold 90% of the addresses. Make sure they can log in, also use friendly beta-testers.
+  - Import the RIPE DB into do-portal
+    - Harmonize DB structure with CERT-eu. 
+    - Import script which throws away previous __RIPE DB__ import (but not manual data)
+  - Implement abuse_c finder via a RESTful API
+  - Possibility to enter manual data (orgs, contacts, associations to netblock) - *for admin accounts*
+  - Add functionality that a (non-admin) user can edit and change her contact infos as well as network infos (*careful*: only sub-netblocks of the netblocks which are assigned to the org of the user).
+  - Manual onboarding: send account logins to the top 10% of the country's IP space which (usually ) hold 90% of the addresses. Make sure they can log in, also use friendly beta-testers.
 
 
 # abuse_finder API
