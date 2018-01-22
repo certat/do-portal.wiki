@@ -15,6 +15,26 @@
   5. Manual onboarding: send account logins to the top 10% of the country's IP space which (usually ) hold 90% of the addresses. Make sure they can log in, also use friendly beta-testers.
 
 
+# abuse_finder API
+
+```
+GET /api/v1/contact?netblock=1.2.3.0/24
+```
+
+Get the direct abuse_c which holds the netblock 1.2.3.0/24 __and only__ this abuse_c
+
+```
+GET /api/v1/contact?netblock=1.2.3.0/24&level_up=1
+```
+
+Return 1.2.3.0/24 and 1.2.3.0/23 org's abuse_c
+
+```
+GET /api/v1/contact?netblock=1.2.3.0/24&level_up_to_higher_netowner=True
+```
+
+TBD...
+
 # OLD --- old scratch info ---
 ## Use cases
 
