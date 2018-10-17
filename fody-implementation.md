@@ -1,7 +1,7 @@
 # import data
 
 psql <database>
-# create schema fody;
+> create schema fody;
 
 $ psql <database> contactdb.pgdump
 
