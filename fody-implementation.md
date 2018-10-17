@@ -7,5 +7,5 @@ $ psql <database> contactdb.pgdump
 
 # data structure
 
-create m:n relation to table fody.organisation_automatic
-
+create 1:n relation of ripe handles to orgranizations using an intersection table in the public namespace.
+The fody namespace should not be touched.
