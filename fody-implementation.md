@@ -1,9 +1,9 @@
 # import data
 
-psql <database>
-> create schema fody;
+`psql <database>`
+`> create schema fody;`
 
-$ psql <database> contactdb.pgdump
+`$ psql <database> < contactdb.pgdump`
 
 # data structure
 
