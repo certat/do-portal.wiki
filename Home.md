@@ -1,8 +1,16 @@
+# handle organisations <=> ip,asn via fody schema
+
+[fody-implementation](fody-implementation)
+
+***
+
 # Topics
   * onboarding: who will be allowed to log in and edit his/her org-data?
   * reality-checker: be able to handle reality versus previous stored data: measure or import for example the RIPE DB. Show diffs when not resolvable. Ask / inform user on diffs. 
   * abuse_c finder: for automation. Need to supply an IP addr/netblock and get the abuse_c for it
   * stats-machine: be able to generate stats of the eventDB via netblocks aggregation
+
+
 
 
 # Implementation steps
