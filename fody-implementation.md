@@ -24,4 +24,4 @@ set search_path to "$user", public, fody;
 
 # API
 
-[Fody API Endpoints](Fody API Endpoints)
+[Fody-API-Endpoints](Fody API Endpoints)
