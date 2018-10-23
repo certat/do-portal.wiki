@@ -21,3 +21,5 @@ set search_path to "$user", public, fody;
  * create m:n relation to table `fody.organisation_automatic `
  * make the `ripe_handle` unique in the intersection table: one do-organization may have many `ripe_handle`s
  * one `ripe_handle` may only be associated with one do-organization
+
+[Fody API Endpoints](Fody API Endpoints)
