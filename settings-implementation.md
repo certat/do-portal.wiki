@@ -6,7 +6,7 @@ settings option with following fields:
 
 This settings should be effective in IntelMQ. The mechanism should be realized by a RESTful API. It should be possible to query all settings at once but also to query for settings for a defined do-orga and/or defined net-object.
 
-curl 'http://127.0.0.1:8000/cp/1.0/settings_tbd/<asn>'
-curl 'http://127.0.0.1:8000/cp/1.0/settings_tbd/<cidr>'
+`curl 'http://127.0.0.1:8000/cp/1.0/settings_tbd/<asn>'`
+`curl 'http://127.0.0.1:8000/cp/1.0/settings_tbd/<cidr>'`
 
 returns settings + abusec + org_id 
