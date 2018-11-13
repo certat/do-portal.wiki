@@ -2,6 +2,8 @@
 
 [fody-implementation](fody-implementation)
 
+[settings-implementation](settings-implementation)
+
 ***
 
 # Topics
