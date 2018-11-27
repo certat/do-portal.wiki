@@ -27,6 +27,8 @@
 
 # abuse_finder API
 
+who is allowed to access this API endpoint?
+
 ```
 GET /api/v1/contact?netblock=1.2.3.0/24
 ```
