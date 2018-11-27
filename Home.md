@@ -27,7 +27,7 @@
 
 # abuse_finder API
 
-who is allowed to access this API endpoint?
+who is allowed to access this API endpoint? => everybody who has the access rights to the underlying objects
 
 as soon a ripe handle is associated with an organization, the abusec of the org has prority. 
 A local abusec (if defined) is returned otherwise the abusec from the ripe handle is returned
