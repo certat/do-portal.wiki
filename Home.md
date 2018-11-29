@@ -34,19 +34,19 @@ A local abusec (if defined) is returned otherwise the abusec from the ripe handl
 The default setting are returned (config tbd) unless more specific setting are defined.
 
 ```
-GET /api/v1/ripe/contact?netblock=1.2.3.0/24
+GET <api-url>/ripe/contact?netblock=1.2.3.0/24
 ```
 
 Get the direct abuse_c which holds the netblock 1.2.3.0/24 __and only__ this abuse_c
 
 ```
-GET /api/v1/ripe/contact?netblock=1.2.3.0/24&level_up=1
+GET <api-url>/ripe/contact?netblock=1.2.3.0/24&level_up=1
 ```
 
 Return 1.2.3.0/24 and 1.2.3.0/23 org's abuse_c
 
 ```
-GET /api/v1/ripe/contact?netblock=1.2.3.0/24&level_up_to_higher_netowner=True
+GET <api-url>/ripe/contact?netblock=1.2.3.0/24&level_up_to_higher_netowner=True
 ```
 
 TBD...
