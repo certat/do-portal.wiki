@@ -34,8 +34,26 @@ A local abusec (if defined) is returned otherwise the abusec from the ripe handl
 The default setting are returned (config tbd) unless more specific setting are defined.
 
 ```
-GET <api-url>/ripe/contact/1.2.3.0/24
+GET <api-url>/ripe/contact/ripe/contact?cidr=195.245.92.0/23  
+returns
+
+{
+  "abusecs": [
+    "abuse@nextlayer.at"
+  ],
+  "notification_setting": {
+    "cidr": "195.245.92.0/23",
+    "delivery_format": "CSV",
+    "delivery_protocol": "Mail",
+    "notification_interval": 604800,
+    "organization_id": null,
+    "ripe_org_hdl": null
+  }
+}
+
 ```
+
+
 
 Get the direct abuse_c which holds the netblock 1.2.3.0/24 __and only__ this abuse_c
 
